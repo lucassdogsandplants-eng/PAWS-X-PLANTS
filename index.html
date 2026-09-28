@@ -5,9 +5,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Clapham Paws &amp; Plants</title>
-<meta name="description" content="Dog walking, pet feeding, plant watering and holiday home checks in Clapham SW4 — by Lucas, your friendly local neighbour. From £5, same-day replies.">
-<meta property="og:title" content="Clapham Paws &amp; Plants — dog walks, plants &amp; holiday checks">
-<meta property="og:description" content="Your actual neighbour, not an agency. Dog walks from £8, plant watering, and the Holiday Package — Clapham SW4.">
+<meta name="description" content="Dog walking, pet feeding, leaf clearing, holiday home checks and plant watering in Clapham SW4 — by Lucas, your friendly local neighbour. From £5, same-day replies.">
+<meta property="og:title" content="Clapham Paws &amp; Plants — dog walks, leaf clearing, holiday checks &amp; plants">
+<meta property="og:description" content="Your actual neighbour, not an agency. Dog walks from £8, leaf clearing, the Holiday Package, and plant watering — Clapham SW4.">
 <meta property="og:image" content="https://lucassdogsandplants-eng.github.io/PAWS-X-PLANTS/preview.jpg">
 <meta property="og:type" content="website">
 <style>
@@ -144,7 +144,7 @@ section{padding:74px 0}
 .svc li::before{content:"✔";position:absolute;left:0;color:var(--leaf);font-weight:900}
 .svc.pet li::before{color:var(--sky-deep)}
 .svc-note{background:#e5f4fb;border-left:4px solid var(--sky-deep);border-radius:10px;padding:14px 16px;margin-bottom:22px;font-size:.88rem;color:var(--ink);line-height:1.5}
-.svc-foot{display:flex;align-items:center;justify-content:space-between;gap:14px;border-top:1px dashed #e8e0cf;padding-top:18px;margin-top:auto}
+.svc-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;border-top:1px dashed #e8e0cf;padding-top:18px;margin-top:auto}
 .svc-price{font-weight:900;font-size:1.25rem;color:var(--sun-deep);line-height:1.15}
 .svc-price small{display:block;font-size:.74rem;color:var(--ink-soft);font-weight:700;margin-top:2px}
 .mini-btn{
@@ -326,6 +326,11 @@ footer .em{color:var(--sun);font-weight:900}
   .svc-grid,.steps,.rev-grid,.area-grid,.contact-card{grid-template-columns:1fr}
   .contact-left,.contact-right{padding:30px}
 }
+@media(max-width:480px){
+  .plan-top{flex-wrap:wrap}
+  .plan-breakdown .pb-row span{min-width:0;overflow-wrap:anywhere}
+  .plan-breakdown .pb-row b{white-space:nowrap}
+}
 @media print{
   header,.burger,.hero-actions,.mini-btn,.nav-cta{display:none}
   body{background:#fff}
@@ -365,9 +370,9 @@ footer .em{color:var(--sun);font-weight:900}
   <div class="blob b2"></div>
   <div class="wrap hero-grid">
     <div>
-      <span class="pill" style="text-transform:uppercase;letter-spacing:.04em">🌞 Full-time all summer · only on weekends from September</span>
-      <h1>Dog walks, plant watering &amp; holiday home checks, <span class="hl">done by a friendly local</span></h1>
-      <p class="lead">Hi, I'm Lucas — a teenager and your neighbour in Clapham. I walk dogs, feed pets, water plants and keep your home looking lived-in while you're away. Reliable, just around the corner, and always the same face. Book me for a one-off or a regular slot.</p>
+      <span class="pill" style="text-transform:uppercase;letter-spacing:.04em">🍂 Weekends during term time · full-time in school holidays</span>
+      <h1>Dog walks, leaf clearing, holiday home checks &amp; plant watering, <span class="hl">done by a friendly local</span></h1>
+      <p class="lead">Hi, I'm Lucas — a teenager and your neighbour in Clapham. I walk dogs, feed pets, clear fallen leaves, keep your home looking lived-in while you're away and water plants. Reliable, just around the corner, and always the same face. Book me for a one-off or a regular slot.</p>
       <div class="hero-actions">
         <button class="btn btn-primary" onclick="scrollToId('contact')">📅 Book a slot</button>
         <button class="btn btn-ghost" onclick="scrollToId('services')">See what I do</button>
@@ -389,14 +394,19 @@ footer .em{color:var(--sun);font-weight:900}
         <div class="hc-price">from £8</div>
       </div>
       <div class="hc-row">
-        <div class="hc-ic g">💧</div>
-        <div><div class="hc-t">Watering plants</div><div class="hc-s">Keep beds &amp; pots alive while away</div></div>
-        <div class="hc-price">from £5</div>
-      </div>
-      <div class="hc-row">
         <div class="hc-ic g">🏖️</div>
         <div><div class="hc-t">Holiday Package</div><div class="hc-s">Plants, bins, post, lights — the full care</div></div>
         <div class="hc-price">£12</div>
+      </div>
+      <div class="hc-row">
+        <div class="hc-ic g">🍂</div>
+        <div><div class="hc-t">Leaf Clearing</div><div class="hc-s">Fallen leaves collected with my leaf vacuum</div></div>
+        <div class="hc-price">from £15</div>
+      </div>
+      <div class="hc-row">
+        <div class="hc-ic g">💧</div>
+        <div><div class="hc-t">Watering plants</div><div class="hc-s">Keep beds &amp; pots alive while away</div></div>
+        <div class="hc-price">from £5</div>
       </div>
     </div>
   </div>
@@ -407,7 +417,7 @@ footer .em{color:var(--sun);font-weight:900}
   <div class="wrap">
     <span class="eyebrow">What I offer</span>
     <h2 class="sec-title">Done properly, or not at all</h2>
-    <p class="sec-sub">I keep my services simple so I can do each one well: happy dogs, fed pets, healthy plants and a home that looks lived-in. Pick what you need — mix and match anytime.</p>
+    <p class="sec-sub">I keep my services simple so I can do each one well: happy dogs, fed pets, cleared leaves, a home that looks lived-in and healthy plants. Pick what you need — mix and match anytime.</p>
     <div class="svc-grid">
       <div class="svc pet reveal">
         <div class="svc-ic">🦮</div>
@@ -440,22 +450,6 @@ footer .em{color:var(--sun);font-weight:900}
           <button class="mini-btn" onclick="chooseService('Pet drop-ins')">Enquire about this</button>
         </div>
       </div>
-      <div class="svc reveal d2">
-        <div class="svc-ic">💧</div>
-        <h3>Plant watering</h3>
-        <p>Off on holiday, or too busy in the summer heat? I'll pop round and keep your plants happy and hydrated so nothing wilts while you're away.</p>
-        <ul>
-          <li>Watering front-garden beds, borders &amp; pots</li>
-          <li>Hanging baskets &amp; window boxes</li>
-          <li>Back-garden &amp; indoor houseplants — if you can leave access</li>
-          <li>A quick photo so you know all's well</li>
-        </ul>
-        <div class="svc-note" style="background:#eafaee;border-left-color:var(--leaf-deep)">💷 Price varies with the size of your garden and number of plants — from £5 per visit, confirmed at the free meet &amp; greet.</div>
-        <div class="svc-foot">
-          <div class="svc-price">from £5<small>per visit</small></div>
-          <button class="mini-btn" onclick="chooseService('Plant watering')">Enquire about this</button>
-        </div>
-      </div>
       <div class="svc reveal d3">
         <div class="svc-ic">🏖️</div>
         <h3>The Holiday Package</h3>
@@ -472,6 +466,37 @@ footer .em{color:var(--sun);font-weight:900}
         <div class="svc-foot">
           <div class="svc-price">£12<small>per visit</small></div>
           <button class="mini-btn" onclick="chooseService('Holiday Package')">Enquire about this</button>
+        </div>
+      </div>
+      <div class="svc reveal d1">
+        <div class="svc-ic">🍂</div>
+        <h3>Leaf Clearing — from £15</h3>
+        <p>I'll collect fallen leaves with my leaf vacuum, leaving the cleared area visibly tidier. Leaf clearing only — no pruning, planting or landscaping.</p>
+        <ul>
+          <li>Vacuum fallen leaves around the garden, including corners where practical</li>
+          <li>Empty the leaf vacuum bag as needed</li>
+          <li>Take the collected leaves away with me</li>
+        </ul>
+        <div class="svc-note" style="background:#eafaee;border-left-color:var(--leaf-deep)">Small, easier jobs from £15. A typical 30–60-minute job is around £20. Larger gardens, heavy leaf fall or longer jobs are £25+ by agreement.</div>
+        <div class="svc-foot">
+          <div class="svc-price">From £15<small>price agreed before starting</small></div>
+          <button class="mini-btn" onclick="chooseService('Leaf Clearing')">Enquire about this</button>
+        </div>
+      </div>
+      <div class="svc reveal d2">
+        <div class="svc-ic">💧</div>
+        <h3>Plant watering</h3>
+        <p>Off on holiday, or too busy in the summer heat? I'll pop round and keep your plants happy and hydrated so nothing wilts while you're away.</p>
+        <ul>
+          <li>Watering front-garden beds, borders &amp; pots</li>
+          <li>Hanging baskets &amp; window boxes</li>
+          <li>Back-garden &amp; indoor houseplants — if you can leave access</li>
+          <li>A quick photo so you know all's well</li>
+        </ul>
+        <div class="svc-note" style="background:#eafaee;border-left-color:var(--leaf-deep)">💷 Price varies with the size of your garden and number of plants — from £5 per visit, confirmed at the free meet &amp; greet.</div>
+        <div class="svc-foot">
+          <div class="svc-price">from £5<small>per visit</small></div>
+          <button class="mini-btn" onclick="chooseService('Plant watering')">Enquire about this</button>
         </div>
       </div>
     </div>
@@ -528,6 +553,10 @@ footer .em{color:var(--sun);font-weight:900}
         <button type="button" class="faq-q">Are your prices fixed?</button>
         <div class="faq-body"><p>The prices on this page are honest guides — you'll always get a clear, fixed price at the free meet &amp; greet before anything is booked, and it never changes after that. Booking more than one service, or several weeks together? Ask about a package rate — combining things always works out cheaper.</p></div>
       </div>
+      <div class="faq reveal">
+        <button type="button" class="faq-q">Do you take the collected leaves away?</button>
+        <div class="faq-body"><p>Yes — I take the collected leaves away with me, so you don't need to provide a garden-waste bin or bags.</p></div>
+      </div>
     </div>
   </div>
 </section>
@@ -567,12 +596,12 @@ footer .em{color:var(--sun);font-weight:900}
       <div class="contact-side reveal d1" style="border-radius:22px">
         <div class="side-badge">🏡 Based in Abbeville Village, SW4</div>
         <h3>Your actual neighbour — not an agency</h3>
-        <p class="side-lead">I'm Lucas, a teenager and local student. I'm available full-time during the school holidays. I do work at weekends, but once term starts on 3 September my studies come first, so I won't be taking any new bookings. That means:</p>
+        <p class="side-lead">I'm Lucas, a teenager and local student. I'm available at weekends during term time and full-time during school holidays, with my studies coming first during the school week. That means:</p>
         <ul class="side-list">
           <li>I walk to you from Abbeville Village — 30 minutes at most</li>
           <li>You always deal with me, the same face each time</li>
           <li>Honest local prices — pay after for one-offs, 50/50 for holiday bookings</li>
-          <li>Flexible around your week — mornings, evenings or weekends</li>
+          <li>Weekend slots during term time — more flexibility in school holidays</li>
           <li>Away for a while? I can do regular check-ups so your home looks lived-in</li>
         </ul>
         <p class="side-foot">Prefer to chat first? Just email and say hello — happy to answer any questions before you book.</p>
@@ -614,19 +643,33 @@ footer .em{color:var(--sun);font-weight:900}
             </div>
           </div>
 
-          <!-- Plant watering -->
-          <div class="plan-card">
-            <div class="plan-top">
-              <div class="plan-info"><span class="plan-emoji">💧</span><div><div class="plan-name">Plant watering</div><div class="plan-desc">Beds, pots, baskets &amp; indoor plants</div></div></div>
-              <div class="stepper"><button type="button" onclick="step('gard',-1)">−</button><b id="gardV">1</b><button type="button" onclick="step('gard',1)">+</button></div>
-            </div>
-          </div>
-
           <!-- Holiday package -->
           <div class="plan-card">
             <div class="plan-top">
               <div class="plan-info"><span class="plan-emoji">🏖️</span><div><div class="plan-name">Holiday package visits</div><div class="plan-desc">Plants + bins + post + lights — the lived-in look while you're away</div></div></div>
               <div class="stepper"><button type="button" onclick="step('holi',-1)">−</button><b id="holiV">0</b><button type="button" onclick="step('holi',1)">+</button></div>
+            </div>
+          </div>
+
+          <!-- Leaf clearing -->
+          <div class="plan-card">
+            <div class="plan-top">
+              <div class="plan-info"><span class="plan-emoji">🍂</span><div><div class="plan-name">Leaf Clearing</div><div class="plan-desc">Fallen leaves collected with my leaf vacuum — no general gardening</div></div></div>
+              <div class="stepper"><button type="button" aria-label="Fewer leaf-clearing visits" onclick="step('leaf',-1)">−</button><b id="leafV">0</b><button type="button" aria-label="More leaf-clearing visits" onclick="step('leaf',1)">+</button></div>
+            </div>
+            <div class="dur-toggle" id="leafToggle">
+              <button type="button" data-price="15" data-label="Small / easy job" class="active" onclick="setServicePrice('leaf',this)">Small / easy<small>from £15</small></button>
+              <button type="button" data-price="20" data-label="Typical 30–60 min job" onclick="setServicePrice('leaf',this)">30–60 min<small>around £20</small></button>
+              <button type="button" data-price="25" data-label="Larger / heavier job" onclick="setServicePrice('leaf',this)">Larger job<small>£25+</small></button>
+            </div>
+            <p class="plan-desc" style="margin:10px 0 0">Leaf-clearing prices are estimates, agreed before starting. Larger gardens, heavy leaf fall or longer jobs cost £25+.</p>
+          </div>
+
+          <!-- Plant watering -->
+          <div class="plan-card">
+            <div class="plan-top">
+              <div class="plan-info"><span class="plan-emoji">💧</span><div><div class="plan-name">Plant watering</div><div class="plan-desc">Beds, pots, baskets &amp; indoor plants</div></div></div>
+              <div class="stepper"><button type="button" onclick="step('gard',-1)">−</button><b id="gardV">1</b><button type="button" onclick="step('gard',1)">+</button></div>
             </div>
           </div>
 
@@ -667,8 +710,9 @@ footer .em{color:var(--sun);font-weight:900}
             <div class="ff-pills">
               <label class="ff-pill"><input type="checkbox" name="interested[]" value="Dog walking"><span>🐕 Dog walking</span></label>
               <label class="ff-pill"><input type="checkbox" name="interested[]" value="Pet drop-ins"><span>🦴 Pet drop-ins</span></label>
-              <label class="ff-pill"><input type="checkbox" name="interested[]" value="Plant watering"><span>💧 Plant watering</span></label>
               <label class="ff-pill"><input type="checkbox" name="interested[]" value="Holiday Package"><span>🏖️ Holiday Package</span></label>
+              <label class="ff-pill"><input type="checkbox" name="interested[]" value="Leaf Clearing"><span>🍂 Leaf Clearing</span></label>
+              <label class="ff-pill"><input type="checkbox" name="interested[]" value="Plant watering"><span>💧 Plant watering</span></label>
               <label class="ff-pill"><input type="checkbox" name="interested[]" value="Something else"><span>💬 Something else</span></label>
             </div>
           </div>
@@ -726,7 +770,7 @@ footer .em{color:var(--sun);font-weight:900}
     </div>
     <p style="margin-bottom:14px">📧 <a href="mailto:lucassdogsandplants@gmail.com" class="em">lucassdogsandplants@gmail.com</a></p>
     <p class="legal">
-      Local dog walking, plant watering &amp; holiday home checks in Clapham, SW4. A casual, self-employed neighbourly service — all bookings start with the enquiry form above.
+      Local dog walking, leaf clearing, holiday home checks &amp; plant watering in Clapham, SW4. A casual, self-employed neighbourly service — all bookings start with the enquiry form above.
     </p>
   </div>
 </footer>
@@ -805,8 +849,9 @@ document.querySelectorAll('.nav-links a, footer .flinks a').forEach(function(a){
 });
 
 /* price calculator */
-var PRICES={walk:8,sit:8,gard:5,holi:12};
-var qty={walks:0,sit:0,gard:0,holi:0};
+var PRICES={walk:8,sit:8,gard:5,holi:12,leaf:15};
+var serviceLabels={leaf:'Small / easy job'};
+var qty={walks:0,sit:0,gard:0,holi:0,leaf:0};
 var walkDurLabel='30 min';
 function setDur(btn){
   document.querySelectorAll('#durToggle button').forEach(function(b){b.classList.remove('active');});
@@ -815,12 +860,19 @@ function setDur(btn){
   walkDurLabel=btn.childNodes[0].textContent.trim();
   calc();
 }
+function setServicePrice(key,btn){
+  document.querySelectorAll('#'+key+'Toggle button').forEach(function(b){b.classList.remove('active');});
+  btn.classList.add('active');
+  PRICES[key]=+btn.getAttribute('data-price');
+  serviceLabels[key]=btn.getAttribute('data-label');
+  calc();
+}
 function step(key,delta){
   qty[key]=Math.max(0,Math.min(7,qty[key]+delta));
   calc();
 }
 function resetPlan(){
-  qty={walks:0,sit:0,gard:0,holi:0};
+  qty={walks:0,sit:0,gard:0,holi:0,leaf:0};
   calc();
 }
 function calc(){
@@ -828,6 +880,7 @@ function calc(){
   document.getElementById('sitV').textContent=qty.sit;
   document.getElementById('gardV').textContent=qty.gard;
   document.getElementById('holiV').textContent=qty.holi;
+  document.getElementById('leafV').textContent=qty.leaf;
   var rows=[], total=0, planText=[];
   function add(label,n,price){
     if(n>0){ var c=n*price; total+=c;
@@ -837,13 +890,15 @@ function calc(){
   }
   add('Walks ('+walkDurLabel+')',qty.walks,PRICES.walk);
   add('Pet drop-ins',qty.sit,PRICES.sit);
-  add('Plant watering',qty.gard,PRICES.gard);
   add('Holiday visits',qty.holi,PRICES.holi);
+  add('Leaf Clearing ('+serviceLabels.leaf+'; estimate)',qty.leaf,PRICES.leaf);
+  add('Plant watering',qty.gard,PRICES.gard);
   var bd=document.getElementById('planBreakdown');
   bd.innerHTML = rows.length ? rows.join('') : '<span class="pb-empty">Add a service to see your plan</span>';
-  document.getElementById('estWeek').textContent='£'+total;
+  var totalPrefix=qty.leaf>0 && PRICES.leaf!==20 ? 'From £' : '£';
+  document.getElementById('estWeek').textContent=totalPrefix+total;
   /* store a readable plan for the enquiry form to attach */
-  window.__planSummary = planText.length ? (planText.join('\n')+'\nEstimated weekly total: £'+total) : '';
+  window.__planSummary = planText.length ? (planText.join('\n')+'\nEstimated weekly total: '+totalPrefix+total+(qty.leaf>0 ? '\nLeaf clearing: final price agreed before starting.' : '')) : '';
 }
 calc();
 
